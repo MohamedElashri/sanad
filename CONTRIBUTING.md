@@ -2,7 +2,21 @@
 
 ## Development
 
-Requires Go 1.26.3+ and Node.js 24+.
+Install Meson 1.3+, Ninja, and Go 1.26.3+ for the CLI. The GitHub Action uses
+Node.js 24+.
+
+```sh
+meson setup build-meson
+meson compile -C build-meson
+meson test -C build-meson --print-errorlogs go
+```
+
+The CLI is `build-meson/sanad`. The default build strips debug symbols and uses
+Go's shared build and module caches. Configure with `-Dbuildtype=debug` to retain
+debug symbols. Use the `setup-action` target before running the Meson `action`
+test suite.
+
+Run the repository checks and Action tests with the following commands.
 
 ```sh
 make check

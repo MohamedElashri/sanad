@@ -1,7 +1,5 @@
 .PHONY: build test race lint check fmt docs-build docs-serve sync-version package-backend test-native sanad-check sanad-local sanad-plan
 
-export GOCACHE ?= $(CURDIR)/.gocache
-export XDG_CACHE_HOME ?= $(CURDIR)/.cache
 VERSION := $(shell cat VERSION)
 COMMIT := $(shell git rev-parse HEAD)
 STATICCHECK ?= $(CURDIR)/bin/staticcheck

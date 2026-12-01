@@ -10,3 +10,5 @@
 /action/node_modules/
 .release-tools/
 plans
+
+/build-meson/
